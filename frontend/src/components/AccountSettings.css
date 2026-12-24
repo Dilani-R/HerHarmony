@@ -1,0 +1,273 @@
+
+.account-page {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 38px 4.5%;
+  color: #30282a;
+}
+
+.account-heading {
+  padding: 12px 0 30px;
+}
+
+.account-eyebrow {
+  display: block;
+  color: #9b594b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.account-heading h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.account-heading p,
+.account-section-title p {
+  color: #84766d;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.account-profile-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  margin: 10px 0 38px;
+  background: #e9ddc9;
+  border: 1px solid #dfd1c2;
+}
+
+.account-avatar {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #493340;
+  color: #f5eee3;
+}
+
+.account-profile-intro {
+  flex: 1;
+  min-width: 0;
+}
+
+.account-profile-intro .account-eyebrow {
+  margin-bottom: 5px;
+}
+
+.account-profile-intro h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: 25px;
+  margin: 0 0 5px;
+}
+
+.account-profile-intro p {
+  color: #84766d;
+  font-size: 12px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.account-member-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #796e68;
+  font-size: 11px;
+}
+
+.account-section {
+  padding: 28px 0 35px;
+  border-bottom: 1px solid #dfd1c2;
+}
+
+.account-section-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.account-section-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background: #e9ddc9;
+  color: #9b594b;
+  border-radius: 50%;
+}
+
+.account-section-title h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: 25px;
+  margin: 0 0 5px;
+}
+
+.account-form {
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.account-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #493340;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #d8c8b7;
+  background: #faf6ef;
+  color: #30282a;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.account-form input:focus {
+  border-color: #9b594b;
+}
+
+.account-form small {
+  color: #93847a;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.account-readonly-field {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 11px 13px;
+  border: 1px solid #dfd1c2;
+  background: #eee5d9;
+  color: #796e68;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.account-readonly-tag {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 10px;
+  color: #69735b;
+}
+
+.account-password-field {
+  display: flex;
+  align-items: center;
+  background: #faf6ef;
+  border: 1px solid #d8c8b7;
+}
+
+.account-password-field:focus-within {
+  border-color: #9b594b;
+}
+
+.account-password-field input {
+  border: 0;
+  background: transparent;
+}
+
+.account-password-field button {
+  border: 0;
+  background: transparent;
+  color: #897a70;
+  cursor: pointer;
+  padding: 10px 13px;
+}
+
+.account-button {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 19px;
+  border: 0;
+  background: #493340;
+  color: #fffaf3;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.account-button:hover {
+  background: #321d2a;
+}
+
+.account-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.account-alert {
+  padding: 12px 14px;
+  font-size: 12px;
+}
+
+.account-error {
+  background: #f5e2dc;
+  color: #8b3e32;
+}
+
+.account-success {
+  background: #e4eadc;
+  color: #526147;
+}
+
+.account-footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 28px 0;
+  color: #897a70;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .account-page {
+    padding: 22px 4%;
+  }
+
+  .account-profile-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 19px;
+  }
+
+  .account-member-date {
+    width: 100%;
+    padding-left: 3px;
+  }
+
+  .account-section-title h2 {
+    font-size: 22px;
+  }
+
+  .account-readonly-tag {
+    display: none;
+  }
+}
